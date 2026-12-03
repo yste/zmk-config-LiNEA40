@@ -71,7 +71,7 @@
         layers = <SCROLL>;
         input-processors =
             <&zip_xy_transform INPUT_TRANSFORM_Y_INVERT>,
-            //スクロール方向を逆転,,,,,,,,,,,,
+            //スクロール方向を逆転,,,,,,,,,,,,,
             <&zip_xy_to_scroll_mapper>;
     };
 };
@@ -98,6 +98,16 @@
         dQuot {
             bindings = <&kp DOUBLE_QUOTES>;
             key-positions = <19 18>;
+        };
+
+        lang1 {
+            bindings = <&kp LANG1>;
+            key-positions = <16 17>;
+        };
+
+        lang2 {
+            bindings = <&kp LANGUAGE_2>;
+            key-positions = <6 7>;
         };
     };
 
